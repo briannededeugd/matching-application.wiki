@@ -4,7 +4,7 @@
 
 * [Ideas & Concept](https://github.com/briannededeugd/matching-application/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/briannededeugd/matching-application/wiki/Target-Audience)
-* [Job Stories]()
+* [Job Stories](https://github.com/briannededeugd/matching-application/wiki/Job-Stories)
 * [Requirements](https://github.com/briannededeugd/matching-application/wiki/Requirements)
 * [Design & Styling]()
 * [Interface]()
