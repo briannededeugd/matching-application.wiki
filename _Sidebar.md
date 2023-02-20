@@ -29,6 +29,6 @@
 
 ## Meta
 
-* [Feedback]()
+* [Feedback](https://github.com/briannededeugd/matching-application/wiki/Feedback)
 * [Process](https://github.com/briannededeugd/matching-application/wiki/Process)
 * [Resources](https://github.com/briannededeugd/matching-application/wiki/Resources)
