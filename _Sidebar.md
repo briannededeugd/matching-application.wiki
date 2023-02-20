@@ -31,4 +31,4 @@
 
 * [Feedback]()
 * [Process]()
-* [Resources]()
+* [Resources](https://github.com/briannededeugd/matching-application/wiki/Resources)
