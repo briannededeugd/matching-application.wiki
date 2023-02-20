@@ -1,4 +1,4 @@
-# Soortgelijke apps
+## Soortgelijke apps
 
 [Bron](https://www.makeuseof.com/best-apps-to-find-new-music/)
 
@@ -13,13 +13,7 @@
     2. Je kan stations opslaan.
     3. Er zijn stations georganiseerd per mood, genre, nieuwe artiesten, activiteiten etc.
 
-## Conclusies
-
-1. Tinder idee voor snelle navigatie
-2. Per lied kunnen bepalen of je iets leuk vind
-3. Van één goed lied naar een boel soortgelijke liedjes kunnen navigeren.
-
-# Doelgroep
+## Doelgroep
 
 [Bron](https://www.start.io/blog/spotify-target-market-segmentation-user-demographics-audience-targeting-strategy/)
 
