@@ -81,6 +81,7 @@ Features:
 Job story:
 When I am ready, I want to have an easier bridge to making the changes I want to make, so I can stay motivated.
 
+# Concept
 ## Rhythm Roulette (gekozen)
 Een resource voor mensen die een playlist willen krijgen op basis van hun muzieksmaak.
 
@@ -102,12 +103,3 @@ Features:
 
 Job story:
 When I feel like discovering new music, I want to be able to filter through options quickly, so I can find songs that fit my current mood.
-
-### Requirement List - Rhythm Roulette
-
-- De gebruiker moet tot in detail zijn/haar bui kunnen beschrijven
-- De applicatie moet voldoende mogelijke resultaten hebben
-- De applicatie moet audio snippets af kunnen spelen
-- De gebruiker moet liedjes op kunnen slaan
-- De gebruiker kan meerdere keren het proces doorlopen terwijl de liedjes van de vorige sessies wel opgeslagen worden
-- De gebruiker moet opgeslagen liedjes terug kunnen vinden
