@@ -12,7 +12,7 @@
 ## Configuration
 
 * [Version Control]()
-* [Local Dev Environment]()
+* [Local Dev Environment](https://github.com/briannededeugd/matching-application/wiki/Local-Dev-Environment)
 * [Linters & Standards]()
 * [Deployment]()
 
