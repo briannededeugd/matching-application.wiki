@@ -2,7 +2,7 @@
 
 ## Concept
 
-* [Ideas & Concept]()
+* [Ideas & Concept](https://github.com/briannededeugd/matching-application/wiki/5-ideeën-%7C%7C--requirement-list)
 * [Target Audience]()
 * [Job Stories]()
 * [Requirements]()
