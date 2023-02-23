@@ -1,0 +1,5 @@
+## Welke templating engine ga ik gebruiken en waarom?
+
+Ik heb gekozen om ESJ Templating te gebruiken. Deze engine is vergelijkbaar met HTML, waar ik al bekend mee ben. Ook gebruikt ESJ de jargon en taal van Javascript. Hierdoor leek het mij makkelijker om binnen een korte tijd de engine onder de knie te krijgen, voor zover dat nodig is voor mijn matching applicatie. Tijdens mijn onderzoek naar de verschillende engines en welke het beste zou passen, heb ik ook kunnen lezen dat ESJ een snelle engine in is in vergelijking met andere templates, zoals Jade en handlebars (deze zouden ook meer moeite vergen om te begrijpen, en ik was bang daar niet de tijd voor te hebben.
+
+Op het eerste oog leek ESJ wel heel complex omdat het overal <% %> had staan, maar het was alsof ik alleen nog even mijn ogen scherp moest stellen. Toen ik eenmaal wist dat <%(=) %> het enige is wat nodig is in de ESJ file, werd het opeens heel erg duidelijk. Daarom heb ik voor ESJ heb gekozen.
