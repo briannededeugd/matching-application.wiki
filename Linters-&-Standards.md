@@ -1,0 +1,3 @@
+De linter die ik gebruik is ESLint. Via het CLI heb ik aangegeven hoe mijn code geformat moet worden, zoals met een TAB als indentation en dubbele quotes in strings. Via de instellingen in VSCode heb ik ingesteld dat mijn code geformat mag worden zodra ik op opslaan 'COMMAND + S' klik.
+
+Ik heb ook Prettier van Microsoft geïnstalleerd. Hier heb ik bepaalde instellingen overeen heb moeten laten komen met mijn ESLint, maar de hoeveelheid viel reuze mee.
