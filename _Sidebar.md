@@ -13,7 +13,7 @@
 
 * [Version Control]()
 * [Local Dev Environment](https://github.com/briannededeugd/matching-application/wiki/Local-Dev-Environment)
-* [Linters & Standards]()
+* [Linters & Standards](https://github.com/briannededeugd/matching-application/wiki/Linters-&-Standards)
 * [Deployment]()
 
 ## Server Side
