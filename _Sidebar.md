@@ -24,6 +24,7 @@
 
 * [APIs Research]()
 * [Progressive Enhancement]()
+* [Client-side Component]()
 
 ## Meta
 
