@@ -7,7 +7,7 @@
 * [Job Stories](https://github.com/briannededeugd/matching-application/wiki/Job-Stories)
 * [Requirements](https://github.com/briannededeugd/matching-application/wiki/Requirements)
 * [Design & Styling](https://github.com/briannededeugd/matching-application/wiki/Design-&-Styling)
-* [Interface]()
+* [Interface](https://github.com/briannededeugd/matching-application/wiki/Interface)
 
 ## Configuration
 
