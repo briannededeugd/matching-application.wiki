@@ -1,5 +1,3 @@
-# [Home]()
-
 ## Concept
 
 * [Ideas & Concept](https://github.com/briannededeugd/matching-application/wiki/Ideas-&-Concept)
