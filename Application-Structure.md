@@ -19,7 +19,42 @@ Stel dat een gebruiker naar het lied luistert en niet vindt dat het bij hun inpu
 De applicatie leest maar drie dingen van de client af: hun keuzes voor de "moods", hun keuzes voor de "feature" en hun keuzes voor de "language". Deze names komen overeen met fields in het schema van mijn MongoDb database en worden daarmee vergeleken. Omdat de keuzes worden weergegeven als checkboxes (die wegens de vormgeving wel wat minder 'checkboxes' en wat meer 'selectieboxes' zijn), staan deze in een formulier met de method "POST". Dit staat mij toe om een bestemming (action="") te definiëren waar ik de data kan verzamelen.
 
 ## Wat er gebeurt met de data op de server
+*Er gebeuren een paar dingen met de data op de server. Ten eerste wordt deze verzameld. Dit bereik ik met req.body.[data]. Met de functie handleUserPost(req, res) verzamel ik het `let` variabel formData, wat req.body is. In de functie handleUserPost kan ik bijvoorbeeld nextPage aanroepen.
+> nextPage is de naam van een onzichtbaar form element, waarmee ik bepaal wat de volgende pagina moet zijn door nextPage een value te geven. Het staat in het formulier zodat hij tegelijkertijd ook als submit-knop dient. In mijn EJS ziet dat er zo uit: <img width="601" alt="Screenshot 2023-03-14 at 19 19 23" src="https://user-images.githubusercontent.com/92082302/225100722-5d2398a1-424d-4bef-9d76-5246abbde3eb.png">
 
+In mijn server.js verzamel ik de data door buiten de scope van handleUserPost `let` variabelen te maken van de gekozen opties van de gebruiker. Ik doe dat buiten de scope omdat ik deze variabelen ook op andere plekken in mijn code gebruik, en het zijn `let` variabelen omdat ze veranderen. Bijvoorbeeld van undefined naar defined in handleUserPost:
 
-What do you do with the data on the server? (clean / filter etc.)
-How did you structure your routes (did you mvc)?
+<img width="344" alt="Screenshot 2023-03-14 at 19 22 34" src="https://user-images.githubusercontent.com/92082302/225101459-3946886b-2fd7-4e8f-8294-1a0067b590cd.png">
+
+Naast de formulieren met `action="/userPost"` heb ik nog een andere POST: het laatste formulier (de taal). Na dit formulier wordt de gebruiker namelijk naar een volgend formulier geredirect, maar naar de resultatenpagina. En omdat dit geen `action="/userPost"` is maar `action="/resultaat"`, wordt de waarde van 'language' alleen hierheen gestuurd.
+
+Die `app.post("/resultaat", async (req, res) => {})` is een grote. Hierin zitten niet alleen de user inputs, maar ook meerdere functies die de allerbeste match berekenen. Met als eerste,
+
+### Filter
+
+Eerst heb ik een variabele genaamd 'songs' gemaakt: `const songs: await Song.find({})`. Deze vindt (en 'pakt') mijn 'songs' collectie uit mijn rhythm_roulette database op MongoDb. Toen heb ik een functie gemaakt met 'songs' als de parameter. 
+
+De eerste functie hierin is om te kijken of de selectedLanguages, oftewel de talen waar mijn gebruiker voor heeft gekozen, overeenkomen met liedjes in mijn database waarvan de waarde van het 'language' veld de gekozen taal is. Alle liedjes waar dit voor klopt worden gereturned. Daarna doe ik hetzelfde met de moods, maar in plaats van dat ik daarvoor kijk naar de hele 'songs' collectie, kijk ik alleen naar de uitkomsten van 'filterOnLanguages' om verder te filteren, en als laatste doe ik dat ook voor de features.
+
+<img width="1086" alt="Screenshot 2023-03-14 at 19 50 41" src="https://user-images.githubusercontent.com/92082302/225107745-bfd5d696-4653-4ec4-bc00-fc9ffdcfc629.png">
+
+### Bereken beste match
+
+Om de beste match te vinden gebruik ik een score-systeem. Ik heb een functie met als parameters de user input en de lijst van liedjes die uit de filters kwam. Hierbinnen maak ik een `let` variabele 'score', waarvan de beginwaarde 0 is. Ik kijk op een vergelijkbare manier als het filteren per categorie of inhoud van de Array of String van de user input overeenkomt met dat van een lied. Is dat zo, dan verhoogt de score.
+
+Nu alle liedjes een score hebben, maak ik een nieuwe array met `map` van het lied en de score ervan. Daarna kan ik die sorteren van hoogste score naar laagste score, en vervolgens kan ik het lied met de hoogste score (wat dan dus nummer 0 in de array is) eruit pikken om te definiëren als beste match.
+
+<img width="1225" alt="Screenshot 2023-03-14 at 19 58 09" src="https://user-images.githubusercontent.com/92082302/225109431-dac48411-9dd0-464b-bb98-1e724772bd79.png">
+
+Die beste match laadt ik vervolgens op de 'resultaat'-pagina. In EJS roep ik verschillende fields van het lied aan wat de beste match is, en zo krijgt de client die te zien!
+
+<img width="1225" alt="Screenshot 2023-03-14 at 20 02 13" src="https://user-images.githubusercontent.com/92082302/225110204-dbc462c2-c1c9-435e-99d2-2e91d5a94f8f.png">
+
+### Update data in database
+
+Naast het ophalen van de data heb ik echter nog een tweede CRUD operation: het updaten van een lied. Wanneer gebruikers eenmaal hun match hebben, kan het zijn dat zij het helemaal niet vinden passen bij wat ze hebben ingevuld. In dat geval kunnen zij een nieuw formulier invullen wat in essentie hetzelfde doet, maar in plaats van dat het door de songs filtert, updatet het de 'moods', 'feature' en 'taal' velden met de input van de gebruiker.
+
+## Hoe ik mijn routes gestructureerd heb
+De routes heb ik zo simpel mogelijk gehouden. Omdat dit de allereerste stap was tijdens het schrijven van de code in server.js, heb ik dit voor mijn begrip even los van elkaar gehouden, dus niet de functie in de eventListener geplaatst. Uiteindelijk was mijn applicatie af, en was ik bang dat ik het stuk zou maken als ik het plotseling anders zou doen.
+
+<img width="479" alt="Screenshot 2023-03-14 at 20 11 00" src="https://user-images.githubusercontent.com/92082302/225112076-023b4494-16bd-4c07-bc10-2c552881f870.png">
