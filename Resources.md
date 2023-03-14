@@ -1,1 +1,3 @@
-1. The different ways to deploy to your server using Git. (z.d.). DeployHQ. https://www.deployhq.com/git/deploy-websites-with-git
+1. Chaney, S. C. (2022, 29 juni). The 7 Best Apps to Help You Find New Music. Make Use Of. https://www.makeuseof.com/best-apps-to-find-new-music/
+2. Gallant, D. (2022, 23 november). Spotify Target Market Segmentation – User Demographics & Audience Targeting Strategy for 2022. Start.io - A Mobile Marketing and Audience Platform. https://www.start.io/blog/spotify-target-market-segmentation-user-demographics-audience-targeting-strategy/
+3. The different ways to deploy to your server using Git. (z.d.). DeployHQ. https://www.deployhq.com/git/deploy-websites-with-git
