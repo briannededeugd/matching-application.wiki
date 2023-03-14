@@ -48,7 +48,10 @@ Dit is hoe de muziek-player eruitziet in mijn EJS:
 
 En dit is de bijbehorende JS:
 
+<img width="763" alt="Screenshot 2023-03-14 at 16 30 48" src="https://user-images.githubusercontent.com/92082302/225052567-a6fd8033-7218-4a39-b5e9-8a5621123b4f.png">
+
+<img width="572" alt="Screenshot 2023-03-14 at 16 31 11" src="https://user-images.githubusercontent.com/92082302/225052702-2515df1f-c60b-4837-ad8a-e6261cab854e.png">
+
 ### Uitkomst
 Als gevolg verplaatst de time-indicator, telt de tijd door en verandert de speel/pauze-knop!
-
-<img width="307" alt="Screenshot 2023-03-14 at 15 57 46" src="https://user-images.githubusercontent.com/92082302/225042899-af521fb1-6251-42c7-b09f-d533e42ec15b.png">
+<img width="309" alt="Screenshot 2023-03-14 at 16 29 16" src="https://user-images.githubusercontent.com/92082302/225052050-a1edd235-d33a-4785-84fa-1b95d675755f.png">
