@@ -32,4 +32,9 @@ Alleen als de elementen er zijn voeg ik een eventListener toe op de checkbox. Al
 ### Uitkomst
 Als gevolg veranderen de images als een checkbox is geselecteerd!
 
+Normaal vs met JS:
+
+<img width="307" alt="Screenshot 2023-03-14 at 15 54 45" src="https://user-images.githubusercontent.com/92082302/225041242-4efd9fdb-17be-424d-9faf-97acc0c8399b.png">
+<img width="307" alt="Screenshot 2023-03-14 at 15 55 51" src="https://user-images.githubusercontent.com/92082302/225041556-1a41ffdb-1d07-435c-bc50-706aaa54b66d.png">
+
 ## Muziekspeler
