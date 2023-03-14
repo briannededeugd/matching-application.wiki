@@ -23,7 +23,7 @@
 ## Client Side
 
 * [APIs Research](https://github.com/briannededeugd/matching-application/wiki/APIs-Research)
-* [Progressive Enhancement]()
+* [Progressive Enhancement](https://github.com/briannededeugd/matching-application/wiki/Progressive-Enhancement)
 * [Client-side Component](https://github.com/briannededeugd/matching-application/wiki/Client-side-Component)
 
 ## Meta
