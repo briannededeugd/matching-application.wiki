@@ -24,3 +24,24 @@ Spotify werd dus geëlimineerd.
 
 3. Deezer API
 Ook vond ik de [Deezer API](https://developers.deezer.com/login?redirect=/api). Deezer biedt ook heel veel informatie over de muziek in hun bibliotheek: infos, verwante radios, genres, zoekopties, playlists, artiesten, tracks, comments en albums.
+
+## Material Icons API
+
+Ik had eerder online in projecten gezien dat mensen wel eens Material Icons gebruikte. Dat snapte ik dan nooit. In hun HTML zeiden ze dan als textContent "play_arrow" en dat leek er dan gewoon maar te komen, als magie.
+
+Dat blijkt dus helemaal geen magie te zijn. Gewoon een API.
+
+Material Icons, een API van Google, is eigenlijk gewoon een grote database met iconen erin, geschikt voor (het bouwen van) webapps en gratis in gebruik. Je importeert Material Icons als een stylesheet met het `<link>` element:
+
+<img width="708" alt="Screenshot 2023-03-14 at 16 39 10" src="https://user-images.githubusercontent.com/92082302/225055077-ded06973-7f2f-4749-b495-c5c08be80e13.png">
+
+En je verwijst vervolgens naar items in de database door 1) het <i> element te gebruiken, 2) deze de class "material-icons" te geven en 3) de naam van het icoon zoals het in de database staat als textContent te gebruiken. Dat ziet er ongeveer zo uit:
+
+<img width="427" alt="Screenshot 2023-03-14 at 16 42 39" src="https://user-images.githubusercontent.com/92082302/225056124-9cfea8b4-f53b-464b-8020-5f5c31946ddd.png">
+
+Op de site ziet het er dan zo uit:
+
+<img width="292" alt="Screenshot 2023-03-14 at 16 43 16" src="https://user-images.githubusercontent.com/92082302/225056363-490b55d6-056d-4dc3-abb5-cd499ad9c975.png">
+
+En zo gebruik ik de Material Icons API.
+
