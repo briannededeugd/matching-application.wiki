@@ -42,10 +42,9 @@ Zodra een gebruiker zijn/haar resultaat heeft ontvangen, moet hij/zij deze uiter
 
 Dit is hoe de muziek-player eruitziet in mijn EJS:
 
-<img width="954" alt="Screenshot 2023-03-14 at 16 01 23" src="https://user-images.githubusercontent.com/92082302/225043259-bc0ce393-4af7-407a-8
+<img width="954" alt="Screenshot 2023-03-14 at 16 01 23" src="https://user-images.githubusercontent.com/92082302/225043259-bc0ce393-4af7-407a-813f-05e968eb66af.png">
 
 <img width="954" alt="Screenshot 2023-03-14 at 16 01 40" src="https://user-images.githubusercontent.com/92082302/225043314-a1fe99d5-71e9-4e36-b689-4c79d53eacf8.png">
-13f-05e968eb66af.png">
 
 En dit is de bijbehorende JS:
 
