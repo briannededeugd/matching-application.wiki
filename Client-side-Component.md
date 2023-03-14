@@ -38,3 +38,18 @@ Normaal vs met JS:
 <img width="307" alt="Screenshot 2023-03-14 at 15 55 51" src="https://user-images.githubusercontent.com/92082302/225041556-1a41ffdb-1d07-435c-bc50-706aaa54b66d.png">
 
 ## Muziekspeler
+Zodra een gebruiker zijn/haar resultaat heeft ontvangen, moet hij/zij deze uiteraard kunnen afspelen en weer die feedback ontvangen over het spelen van de muziek. Daarom heb ik een custom muziek-player gebouwd.
+
+Dit is hoe de muziek-player eruitziet in mijn EJS:
+
+<img width="954" alt="Screenshot 2023-03-14 at 16 01 23" src="https://user-images.githubusercontent.com/92082302/225043259-bc0ce393-4af7-407a-8
+
+<img width="954" alt="Screenshot 2023-03-14 at 16 01 40" src="https://user-images.githubusercontent.com/92082302/225043314-a1fe99d5-71e9-4e36-b689-4c79d53eacf8.png">
+13f-05e968eb66af.png">
+
+En dit is de bijbehorende JS:
+
+### Uitkomst
+Als gevolg verplaatst de time-indicator, telt de tijd door en verandert de speel/pauze-knop!
+
+<img width="307" alt="Screenshot 2023-03-14 at 15 57 46" src="https://user-images.githubusercontent.com/92082302/225042899-af521fb1-6251-42c7-b09f-d533e42ec15b.png">
