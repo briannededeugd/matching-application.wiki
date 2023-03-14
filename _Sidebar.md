@@ -18,7 +18,7 @@
 
 * [Templating Engine](https://github.com/briannededeugd/matching-application/wiki/Templating-Engine)
 * [Application Structure]()
-* [Database Structure]()
+* [Database Structure](https://github.com/briannededeugd/matching-application/wiki/Database-Structure)
 
 ## Client Side
 
