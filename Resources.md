@@ -1,1 +1,1 @@
-(Resources here)
+1. The different ways to deploy to your server using Git. (z.d.). DeployHQ. https://www.deployhq.com/git/deploy-websites-with-git
