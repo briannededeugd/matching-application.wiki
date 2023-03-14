@@ -6,7 +6,7 @@ Goed bezig, ga zo door! Ook goed om te zien dat je comments schrijft bij je code
 > Op het moment dat ik deze feedback log heb ik het nog niet aangepast :)
 
 **Feedback op werk week 3 + 4**
-`(Github sticker gekregen omdat ik goed bezig was.) `
+`(Github sticker gekregen omdat ik goed bezig was.) `  
 Oefenen met json file ipv een mongodb database kan omdat het vergelijkbaar is. Gebruik bijvoorbeeld myData[0].title om de songtitel van een lied in te laden in je EJS.
 > Dit is gelukt en heeft mij ook meteen wat rust gegeven over hoe het straks gaat met EJS!
 
