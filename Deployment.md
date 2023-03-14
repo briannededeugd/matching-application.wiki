@@ -4,6 +4,8 @@ Voordat ik aan de slag ging met deployment, was het voor mij van belang dat ik w
 
 * Deployment gaat over het overzetten van lokale veranderingen naar de online versie. In mijn geval houdt dit in: mijn lokale code versturen of pushen om de versie die momenteel op Github staat bij te werken / te vervangen.
 * In het verleden heb ik voor schoolopdrachten CyberDuck gebruikt, wat qua deployment een drag-and-drop systeem was. Maar daar heb je bijvoorbeeld geen functies zoals het terugdraaien van wat je eerder (fout) hebt gedaan of een functie waardoor je zeker weet dat je de meest recente en correcte code upload. Daarom moet ik een deployment service vinden.
+* Ik heb er even aan gedacht om Heroku te gebruiken, omdat dit populair was bij studenten uit vorige jaren. Uit mijn onderzoek bleek daarbij dat Heroku je toestaat om automatisch je werk naar Github te pushen, wat mij in eerste instantie wel handig leek, maar toen weer niet. Ik heb namelijk een beetje een systeem als het op deployment aankomt: ik push mijn werk als 1) iets heel moeilijks mij eindelijk gelukt is, 2) ik feedback of hulp zoek en de meest up-to-date versie naar Github wil sturen zodat degene die mij helpt mee kan kijken, 3) ik na een 'sessie' (zoals een lange dag) stop en het niet alleen lokaal op wil slaan. Om deze redenen zou het niet fijn zijn om automatisch te pushen, want dan zou ik het overzicht kwijtraken of ongewenste versies op Github zetten. En Heroku heeft wel de mogelijkheid om het handmatig te doen, maar dat doe ik al met Git, waarmee ik nu bekend ben. Ik zag niet het punt om over te schakelen naar een andere service puur om over te schakelen naar een andere service. Ergens hoort dat ook wel een beetje bij mijn optimale dev environment.
+
 
 ## Deployment method
 
