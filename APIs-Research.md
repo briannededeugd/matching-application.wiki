@@ -25,3 +25,11 @@ Eén groot ding was erg lastig voor mij als ik nadacht over het gebruik van een 
 2. De artiest;
 3. De albumcover,
 En aanvullende informatie die aansloot op de werking van mijn applicatie: moods, de beste features van het lied, en de talen waarin deze gezongen werd.
+
+Ik besloot om de Spotify API te gebruiken. Toen ik naar de installatie-tutorial keek, bleek dat ik een account zou moeten hebben voor het gebruik van de API in mijn applicatie, en Spotify is de enige (de voornaamste) muziekapp die ik gebruik.
+
+Er was alleen een probleem...
+
+De Spotify API ging niet om de implementatie van muziekdata-- het ging over de implementatie van het luistergedrag en daarop afgestemde filters van de gebruiker. De API vereiste dat de eerste zaak die mijn gebruikers tegen zouden komen een Spotify inlog-scherm was, waarin ze Rhythm Roulette toegang verlenen tot hun persoonlijke gedrag en ik die informatie zou kunnen gebruiken in de app. Maar dat is helemaal niet de bedoeling. Uiteraard moet mijn applicatie starten met mijn applicatie en niet slechts werkend zijn indien mijn gebruiker op een derde-partij applicatie heeft ingelogd. Rhythm Roulette is geen Spotify-app, het is een muziekapp, en uiteraard is het hele principe dat gebruikers gloednieuwe muziek ontdekken. Niet muziek die ze waarschijnlijk al in het 'Aanbevolen' tabje van hun playlists te zien krijgen.
+
+Spotify werd dus geëlimineerd. 
