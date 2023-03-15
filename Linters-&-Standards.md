@@ -18,20 +18,50 @@ Nadelen ESLint:
 
 #### Stylelint
 
-Stylelint is een CSS-linter die controleert op syntaxfouten, stijlschendingen en andere problemen. Het heeft veel regels die kunnen worden aangepast aan uw codeerstijl. 
+Stylelint is geen serverside linter, maar een CSS-linter die controleert op syntaxfouten en inconsistenties in de stijl (en meer andere problemen). Ook hierin kan veel gecustomized worden.
 
 Voordelen: 
 
-kan syntaxisfouten, stijlschendingen en andere problemen in CSS en SCSS opsporen 
-Zeer aanpasbaar met veel beschikbare regels Kan 
-goed worden geïntegreerd met veel editors, waaronder Visual Studio Code 
+* Kan syntax fouten, stijl inconsistenties en andere problemen in CSS en SCSS opmerken 
+* Aanpasbaar met veel beschikbare rules
+* Ook beschikbaar in VS-code
+ 
 Nadelen: 
 
-kan moeilijk zijn om correct te configureren 
-Regels kunnen overweldigend of verwarrend zijn voor beginners.
+* Geen serverside / JS linter
+* Latig om op de juiste manier te configureren
+
+#### JSHint
+
+JSHint is een JavaScript-linter die helpt bij het vinden van fouten en het incorporeren van codeerstijlen. Het heeft een makkelijkere configuratie dan ESLint. 
+
+Voordelen: 
+
+* Makkelijke configuratie en rules
+* Kan fouten opsporen en basisconventies voor codeerstijl uitvoeren
+* Kan goed worden geïntegreerd met veel Visual Studio Code 
+
+Nadelen: 
+
+* Minder aanpassingsopties dan ESLint 
+* Beperkte mogelijkheid voor best practices of verbeteringen
+
+#### StandardJS
+
+StandardJS is een makkelijke JavaScript-linter. Het heeft een set regels die al 'besloten' zijn en die je als gebruiker niet aan mag passen.
+
+Voordelen: 
+
+* Omdat het allemaal al geregeld en gedefinieerd is hoef je niet de moeite te nemen om rules in te stellen
+* Beschikbaar als plugin op Visual Studio Code 
+
+Nadelen: 
+
+* Beperkte mogelijkheid om regels of configuratie aan te passen 
+* Niet voor iedereen / elk project / elke codeerstijl geschikt
 
 ### Gekozen linter
-De linter die ik gebruik is ESLint. Via het CLI heb ik aangegeven hoe mijn code geformat moet worden, zoals met een TAB als indentation en dubbele quotes in strings. Via de instellingen in VSCode heb ik ingesteld dat mijn code geformat mag worden zodra ik op opslaan 'COMMAND + S' klik. Het analyseert snel de code en geeft in de terminal en in het CLI weer wat de inconsistenties zijn en of ik bijvoorbeeld variabelen heb aangemaakt die nergens gebruikt worden/
+De linter die ik gebruik is ESLint. Via het CLI heb ik aangegeven hoe mijn code geformat moet worden, zoals met een TAB als indentation en dubbele quotes in strings. Via de instellingen in VSCode heb ik ingesteld dat mijn code geformat mag worden zodra ik op opslaan 'COMMAND + S' klik. Het analyseert snel de code en geeft in de terminal en in het CLI weer wat de inconsistenties zijn en of ik bijvoorbeeld variabelen heb aangemaakt die nergens gebruikt worden.
 
 ## Formatters / standards
 ### Prettier
