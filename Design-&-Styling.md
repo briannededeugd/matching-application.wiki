@@ -1,3 +1,9 @@
+
+## Styling
+Rhythm Roulette is standaard een donkere, gezellige applicatie, om een aantal redenen:
+* Door de 'dark' vormgeving van de app ligt de focus op de content, die (letterlijk) uitgelicht is;
+* Dark modes hebben voor de gebruiker veel voordelen. Het is fijn voor de ogen, er is minder 'glare' op het scherm, het is goed voor de batter wow
+
 ## Style Guide
 ### Text
 Font: Inter, Google Fonts.  
