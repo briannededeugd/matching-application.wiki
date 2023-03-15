@@ -1,6 +1,6 @@
 ## Rhythm Roulette
 
-### MUSTS:
+### MUST HAVES:
 - De gebruiker moet tot in detail zijn/haar bui kunnen beschrijven
 - De applicatie moet voldoende mogelijke resultaten hebben (er moeten genoeg liedjes in de database staan)
 - De applicatie moet audio snippets af kunnen spelen
