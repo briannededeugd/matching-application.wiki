@@ -98,8 +98,7 @@ Features:
     - NL
     - Anders
     - Geen voorkeur
-- Kies uit drie snippets het lied dat het je meest aanspreekt
-- Korte playlist: kan liedjes opslaan
+- Kan een lied (de metadata ervan) aanpassen als het niet past bij hun keuzes.
 
 Job story:
-When I feel like discovering new music, I want to be able to filter through options quickly, so I can find songs that fit my current mood.
+When I feel like discovering new music, I want to be able to filter through options quickly, so I can find a song that fit my current mood.
